@@ -22,9 +22,10 @@ Client environment: `Windows`
 * use protos file to add sub protocol
 * understand `HTTP`, `HTTPS`, `DNS` protocol, how `ndpi` library identify a packet is belong to `HTTP`, `HTTPS`, `DNS`
 
- Exercise: change `ndpi example` to:
+ **Exercise**: change `ndpi example` to:
 * monitor all devices if command line don't have `-i` option
-* new param `-a` to get ip addresses of interfaces need to monitor
+* new param `-a` to get ip addresses of interfaces for monitoring
+* define your custom protocols (3 - 5 protocols)
 
 ## Week 3
   Start project with name `netmon` that has existed functions of `ndpi example`, but `netmon` only accept these parameters: `-i`, `-a`, `-m`, `-p`
