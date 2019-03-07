@@ -4,30 +4,37 @@
 
 Client environment: `Windows`
 
-## Week 1
+## Week 1, Week 2
   Overview the project
+  
+  Knowledge requirement:
 * C/C++
 * git
 * tcp/ip
 * network protocol
 * network analytic
+* programming with `pcap` library
 
-## Week 2
- Understand `ndpi` features by `ndpi example` (ndpi example is located at https://github.com/hoangspace/nDPI/tree/intern/ndpi)
+ Understand `ndpi` features by `ndpi example` (`ndpi example` is located at https://github.com/hoangspace/nDPI/tree/intern/ndpi)
 * supported protocols
 * terms: packet, throughput, flow, server, client
-* `TBD`
+* add, remove protocols from library
+* use protos file to add sub protocol
+* understand `HTTP`, `HTTPS`, `DNS` protocol, how `ndpi` library identify a packet is belong to `HTTP, `HTTPS`, `DNS`
+
+ Exercise: change `ndpi example` to:
+* monitor all devices if command line don't have `-i` option
+* new param `-a` to get ip addresses of interfaces need to monitor
 
 ## Week 3
-  Start project with name `netmon` that has existed functions of `ndpi example`, exercise to change some function of `ndpi example`
+  Start project with name `netmon` that has existed functions of `ndpi example`, but `netmon` only accept these parameters: `-i`, `-a`, `-m`, `-p`
 
-  `TBD`
-## Week 4, Week 5
+## Week 4, Week 5, Week 6
   Coding and complete `netmon`, target protocols: HTTP, HTTPS, FTP, Google, Facebook, DNS, Web8080, RDP, and `some custom protocols`
 
    Raw data export to one file for each duration ( default duration is 30 seconds, this value can be modified):
-      `flow_id, dttm_fist, dttm_last, machine_name, protocol_name, packets_count, bytes_send, bytes_receive, source_ip, dest_ip packet_size_64, packet_size_128, packet_size_256, packet_size_512, packet_size_1024, packet_size_1024p`
-* `flow_id`: id of the flow
+      `flow_id, dttm_fist, dttm_last, machine_name, protocol_name, packets_count, bytes_send, bytes_receive, source_ip, dest_ip, packet_size_64, packet_size_128, packet_size_256, packet_size_512, packet_size_1024, packet_size_1024p`
+* `flow_id`: id of the flow (uuid)
 * `dttm_fist`: date time when it get first packet
 * `dttm_last`: date time when it get last packet
 * `machine_name`: machine name or hostname of reported client
@@ -43,15 +50,24 @@ Client environment: `Windows`
 * `packet_size_512`: total packets have 256 < size <= 512 bytes
 * `packet_size_1024`: total packets have 512 < size <= 1024 bytes
 * `packet_size_1024p`: total packets have size > 1024 bytes
-# Week 6
-  Build system ELK
 
-  `TBD`
-# Week 7
-  Integrate all modules, test and fix bugs
+**Example**: 
+`netmon-2019-03-07-154900.txt`
+```
+flow_id=5db20e6a-5c20-466e-8f70-ff52fc6e020c, dttm_fist=2019-03-07 15:49:15.456, dttm_last=2019-03-07 15:49:17.358, machine_name=PC-231, protocol_name=HTTP, packets_count=3, bytes_send=123, bytes_receive=638, source_ip=192.168.76.133, dest_ip=10.45.75.135, packet_size_64=0, packet_size_128=0, packet_size_256=2, packet_size_512=1, packet_size_1024=0, packet_size_1024p=0
+flow_id=090d39b5-6ec9-48d4-93ec-06f4e975efbd, dttm_fist=2019-03-07 15:49:14.241, dttm_last=2019-03-07 15:49:19.957, machine_name=PC-231, protocol_name=HTTP, packets_count=7, bytes_send=453, bytes_receive=9785, source_ip=192.168.76.133, dest_ip=10.45.75.124, packet_size_64=0, packet_size_128=1, packet_size_256=1, packet_size_512=3, packet_size_1024=2, packet_size_1024p=0
+```
 
-  `TBD`
-# Week 8
+# Week 7, Week 8
+  Build ELK system
+* Deploy Elasticseach
+* Deploy Kibana, configure Kibana to work with Elasticsearch
+* Deploy Logstash on client, configure Logstash to work with Elasticsearch
+* Configure Logstash can use and parse output files of `netmon`
+* Create Kibana dashboard with charts: Client list table (table chart), Throughput total (line chart), Throughput by client (line chart), Packet size percentile (percentile chart), Protocols Volume (pie chart)
+
+# Week 9
   Report, evaluation, complete the project
 
-  `TBD`
+  Backup time
+
