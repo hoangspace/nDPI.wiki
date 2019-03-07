@@ -1,5 +1,7 @@
 # Network Monitoring by using nDPI library
 
+![](https://raw.githubusercontent.com/hoangspace/nDPI/intern/ndpi/Intern%20Network%20Monitoring.png)
+
 Client environment: `Windows`
 
 ## Week 1
