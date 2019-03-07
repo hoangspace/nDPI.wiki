@@ -21,7 +21,7 @@ Client environment: `Windows`
 
   `TBD`
 ## Week 4, Week 5
-  Coding and complete netmon, target protocols: HTTP, HTTPS, FTP, Google, Facebook, DNS, Web8080, RDP, and `some custom protocols`
+  Coding and complete `netmon`, target protocols: HTTP, HTTPS, FTP, Google, Facebook, DNS, Web8080, RDP, and `some custom protocols`
 
    Raw data export to one file for each duration ( default duration is 30 seconds, this value can be modified):
       `flow_id, dttm_fist, dttm_last, machine_name, protocol_name, packets_count, bytes_send, bytes_receive, source_ip, dest_ip packet_size_64, packet_size_128, packet_size_256, packet_size_512, packet_size_1024, packet_size_1024p`
@@ -29,7 +29,7 @@ Client environment: `Windows`
 * `dttm_fist`: date time when it get first packet
 * `dttm_last`: date time when it get last packet
 * `machine_name`: machine name or hostname of reported client
-* `protocol_name`: name of protocol, example: HTTP, FTP, Google, ...
+* `protocol_name`: name of protocol, example: `HTTP`, `FTP`, `Google`, ...
 * `packets_count`: total packets in monitoring duration
 * `bytes_send`: total bytes sent in monitoring duration
 * `bytes_receive`: total bytes received in monitoring duration
