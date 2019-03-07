@@ -20,7 +20,7 @@ Client environment: `Windows`
 * terms: packet, throughput, flow, server, client
 * add, remove protocols from library
 * use protos file to add sub protocol
-* understand `HTTP`, `HTTPS`, `DNS` protocol, how `ndpi` library identify a packet is belong to `HTTP, `HTTPS`, `DNS`
+* understand `HTTP`, `HTTPS`, `DNS` protocol, how `ndpi` library identify a packet is belong to `HTTP`, `HTTPS`, `DNS`
 
  Exercise: change `ndpi example` to:
 * monitor all devices if command line don't have `-i` option
